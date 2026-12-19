@@ -1,0 +1,374 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+    color: #1e293b;
+}
+
+h1 {
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #2563eb;
+    font-size: 22px;
+}
+
+p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+form {
+    background-color: white;
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+}
+
+form br {
+    display: none;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 22px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    background-color: #f8fafc;
+}
+
+input:focus, textarea:focus, .search-form select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    background-color: white;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+button[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+button[type="reset"] {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+button[type="reset"]:hover {
+    background-color: #cbd5e1;
+}
+
+.profile-card {
+    background-color: white;
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+}
+
+.profile-card h3 {
+    color: #1e3a8a;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.profile-item strong {
+    display: block;
+    color: #2563eb;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.profile-item p {
+    text-align: left;
+    color: #334155;
+    margin: 0;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.back-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    margin-top: 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* === Tambahan Assignment 2 === */
+.alert-success {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.secondary-btn {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #0f172a;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-left: 6px;
+}
+
+.secondary-btn:hover {
+    background-color: #334155;
+}
+
+.action-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.action-links .back-btn,
+.action-links .secondary-btn {
+    margin: 0;
+    width: 100%;
+    display: block;
+}
+
+.table-card {
+    background-color: white;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+}
+
+.search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 100%;
+    padding: 0;
+    margin: 0 0 25px 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    align-items: center;
+}
+
+.search-form input[type="text"] {
+    flex: 1;
+    width: auto;
+    min-width: 220px;
+    margin-bottom: 0;
+}
+
+.search-form select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    background-color: #f8fafc;
+}
+
+.reset-link,
+.add-link {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.reset-link {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.reset-link:hover {
+    background-color: #cbd5e1;
+}
+
+.add-link {
+    background-color: #16a34a;
+    color: white;
+}
+
+.add-link:hover {
+    background-color: #15803d;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.profile-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.profile-table th,
+.profile-table td {
+    border: 1px solid #e2e8f0;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.profile-table th {
+    background-color: #2563eb;
+    color: white;
+    white-space: nowrap;
+}
+
+.profile-table tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.delete-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #dc2626;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.delete-btn:hover {
+    background-color: #b91c1c;
+}
+
+.empty-msg {
+    text-align: center;
+    color: #64748b;
+    padding: 20px 0;
+    margin-bottom: 0;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    form, .profile-card, .table-card {
+        padding: 22px;
+    }
+
+    button, .secondary-btn {
+        width: 100%;
+        margin: 0 0 10px 0;
+    }
+
+    .search-form input[type="text"],
+    .search-form select,
+    .search-form button,
+    .reset-link,
+    .add-link {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+}
+
+/* === Butang Edit Profile === */
+.action-buttons {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.edit-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #f59e0b;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.edit-btn:hover {
+    background-color: #d97706;
+}
